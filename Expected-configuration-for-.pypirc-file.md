@@ -1,4 +1,4 @@
-pypi]: https://pypi.python.org/pypi
+[pypi]: https://pypi.python.org/pypi
 
 To run **make testrelease** or **make release** to deploy ndex_webapp_python_exporters to [PyPI][pypi] you must have credentials set up. 
 
